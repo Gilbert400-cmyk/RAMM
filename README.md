@@ -1,4 +1,4 @@
-# Registration Form (Semantic HTML Implementation)
+# Registration Form
 
 ## 📌 Project Overview
 This repository contains a semantic HTML form implementation created as part of an assignment.  
